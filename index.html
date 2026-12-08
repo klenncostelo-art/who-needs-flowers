@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Who needs flowers? For Yumi Imera</title>
+<meta name="claude:search" content="An animated sunflower bouquet drawn entirely in code on a plain black background, with the caption Who needs FLOWERS? When you can CODE them. and a dedication line. Looks like a vertical social-media video clip.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap">
+<style>
+  :root{ --bg:#000; --fg:#fff; }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:var(--bg);overflow:hidden}
+  body{display:flex;align-items:center;justify-content:center;
+       padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+  svg{height:100%;max-width:100%;aspect-ratio:720/1280;display:block}
+  .script{font-family:'Kaushan Script','Brush Script MT','Segoe Script',cursive;font-style:italic;fill:var(--fg)}
+  .code{font-family:'Consolas','Menlo','DejaVu Sans Mono',monospace;font-size:27px;font-style:italic}
+  .ln{fill:#6b6b78;font-size:24px}
+  .kw{fill:#b05ccf}.st{fill:#7fb36a}.id{fill:#5aa8d8}.tx{fill:#c9c9d3}.fn{fill:#d9c27a}
+  .sway{transform-origin:370px 990px;animation:sway 6.3s ease-in-out infinite}
+  .sway2{transform-origin:370px 990px;animation:sway 6.3s ease-in-out infinite reverse;animation-duration:4.2s}
+  @keyframes sway{0%,100%{transform:rotate(-1.2deg)}50%{transform:rotate(1.4deg)}}
+  .streak{animation:fl 6.3s linear infinite}
+  @keyframes fl{0%,100%{opacity:.25}50%{opacity:.55}}
+  .cur{animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  .glow{animation:pulse 3s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:.85}50%{opacity:1}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<svg id="stage" viewBox="0 0 720 1280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sunflowers drawn in code. Who needs flowers? When you can code them. For Yumi Imera">
+  <defs>
+    <filter id="fuzz" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="5"/>
+    </filter>
+    <linearGradient id="petal" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#e58a10"/><stop offset=".5" stop-color="#f7b914"/><stop offset="1" stop-color="#ffe063"/>
+    </linearGradient>
+    <linearGradient id="petal2" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#c46f0c"/><stop offset=".6" stop-color="#e9a512"/><stop offset="1" stop-color="#f7cf45"/>
+    </linearGradient>
+    <radialGradient id="disc" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2a1208"/><stop offset=".6" stop-color="#4a1a0b"/>
+      <stop offset=".85" stop-color="#8c2d14"/><stop offset="1" stop-color="#c7561f"/>
+    </radialGradient>
+    <radialGradient id="gdisc" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#6aa23a"/><stop offset=".7" stop-color="#2f6a22"/><stop offset="1" stop-color="#1c4a18"/>
+    </radialGradient>
+    <linearGradient id="stem" x1="0" x2="1">
+      <stop offset="0" stop-color="#1e5a1c"/><stop offset=".5" stop-color="#3f8a2e"/><stop offset="1" stop-color="#1b4d19"/>
+    </linearGradient>
+    <linearGradient id="fadeT" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".0"/>
+    </linearGradient>
+    <linearGradient id="edgeT" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity=".5"/><stop offset="1" stop-color="#000" stop-opacity=".1"/>
+    </linearGradient>
+    <linearGradient id="edgeB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity=".1"/><stop offset="1" stop-color="#000" stop-opacity=".55"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="1.2"/></filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity=".9"/>
+    </filter>
+  </defs>
+
+  <rect width="720" height="1280" fill="#000"/>
+
+  <!-- TOP CODE PANEL (removed) -->
+  <g opacity=".62" display="none">
+    <rect x="0" y="18" width="720" height="265" fill="#0f0f16"/>
+    <g transform="translate(150 30) skewY(9) rotate(2)" class="code">
+      <text y="40"><tspan class="ln" x="-100">1</tspan><tspan class="kw" x="0">import </tspan><tspan class="id">search </tspan><tspan class="kw">from </tspan><tspan class="st">'../../assets/images/search.svg'</tspan></text>
+      <text y="70"><tspan class="ln" x="-100">2</tspan><tspan class="kw" x="0">import </tspan><tspan class="id">back </tspan><tspan class="kw">from </tspan><tspan class="st">'../../assets/images/back.svg'</tspan></text>
+      <text y="100"><tspan class="ln" x="-100">3</tspan><tspan class="kw" x="0">import </tspan><tspan class="id">reset </tspan><tspan class="kw">from </tspan><tspan class="st">'../../assets/images/reset.svg'</tspan></text>
+      <text y="130"><tspan class="ln" x="-100">4</tspan><tspan class="kw" x="0">import </tspan><tspan class="tx">{ useEffect, useState } </tspan><tspan class="kw">from </tspan><tspan class="st">'react'</tspan></text>
+      <text y="160"><tspan class="ln" x="-100">5</tspan><tspan class="kw" x="0">import </tspan><tspan class="id">i18next </tspan><tspan class="kw">from </tspan><tspan class="st">'i18next'</tspan></text>
+      <text y="190"><tspan class="ln" x="-100">6</tspan><tspan class="kw" x="0">import </tspan><tspan class="tx">{ TodoContext } </tspan><tspan class="kw">from </tspan><tspan class="st">'../../context/…'</tspan></text>
+      <text y="220"><tspan class="ln" x="-100">8</tspan><tspan class="kw" x="0">const </tspan><tspan class="fn">Header </tspan><tspan class="tx">= () =&gt; {</tspan></text>
+    </g>
+    <text x="22" y="40" class="code" style="font-size:20px" fill="#8a8a98">src › components › header › ⚛ header.jsx › Header</text>
+  </g>
+  
+
+  <!-- BOTTOM CODE PANEL (removed) -->
+  <g opacity=".55" display="none">
+    <rect x="0" y="1000" width="720" height="260" fill="#0d0d13"/>
+    <g class="code" transform="translate(-6 1000) skewY(-1.5)">
+      <text y="22" fill="#9a9aa8" x="150">&lt;/header&gt;</text>
+      <text y="56" fill="#9a9aa8" x="215">) : (</text>
+      <text y="90" x="175"><tspan class="kw">&lt;header </tspan><tspan class="id">className</tspan><tspan class="tx">=</tspan><tspan class="st">"header"</tspan><tspan class="kw">&gt;</tspan></text>
+      <text y="125" x="265"><tspan class="kw">&lt;button </tspan><tspan class="id">onClick</tspan><tspan class="tx">={()=&gt;setshowSearch(false</tspan></text>
+      <text y="160" x="265"><tspan class="kw">&lt;input </tspan><tspan class="id">type</tspan><tspan class="tx">=</tspan><tspan class="st">"text" </tspan><tspan class="id">placeholder</tspan><tspan class="tx">={t('searc</tspan></text>
+      <text y="195" x="265"><tspan class="kw">&lt;button&gt;&lt;img </tspan><tspan class="id">src</tspan><tspan class="tx">={reset} </tspan><tspan class="id">alt</tspan><tspan class="tx">=</tspan><tspan class="st">"#" </tspan><tspan class="kw">/&gt;&lt;/but</tspan></text>
+      <text y="232" x="215" fill="#d9d9e2"><tspan class="kw">&lt;/header&gt;</tspan><tspan class="cur tx">|</tspan></text>
+    </g>
+    <g class="ln code" fill="#6b6b78" style="font-size:24px">
+      <text x="95" y="1015">32</text><text x="95" y="1050">33</text><text x="95" y="1084">34</text><text x="95" y="1118">35</text><text x="95" y="1152">36</text><text x="95" y="1186">37</text><text x="95" y="1222" fill="#ddd">38</text><text x="95" y="1256">39</text>
+    </g>
+  </g>
+  
+
+  <!-- BOUQUET (drawn by script) -->
+  <g id="bouquet"></g>
+
+  <!-- faint motion streaks, as in the clip -->
+  <g class="streak" stroke="#fff" stroke-linecap="round" id="streaks"></g>
+
+  <!-- CAPTION -->
+  <g class="script" filter="url(#shadow)">
+    <text x="88" y="170" font-size="36">Who needs FLOWERS?</text>
+    <text x="74" y="226" font-size="38">When you can CODE them.</text>
+  </g>
+
+  <!-- DEDICATION -->
+  <g class="glow">
+    <text class="script" x="360" y="1112" text-anchor="middle" font-size="58" filter="url(#shadow)">For Yumi Imera</text>
+  </g>
+</svg>
+
+<script>
+(function(){
+  var NS='http://www.w3.org/2000/svg';
+  function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
+  // seeded random so the bouquet looks identical every load
+  var s=7;function r(){s=(s*9301+49297)%233280;return s/233280;}
+  var root=document.getElementById('bouquet');
+  var BX=370,BY=992;
+
+  // ---- stems & leaves ----
+  var stems=el('g',{},root);
+  function stem(pts,w){
+    el('path',{d:pts,fill:'none',stroke:'url(#stem)','stroke-width':w,'stroke-linecap':'round',filter:'url(#fuzz)'},stems);
+  }
+  function leaf(x,y,len,wd,rot){
+    el('path',{d:'M0 0 C'+(len*.3)+' '+(-wd)+' '+(len*.8)+' '+(-wd*.6)+' '+len+' 0 C'+(len*.8)+' '+(wd*.6)+' '+(len*.3)+' '+wd+' 0 0Z',
+      fill:'#2f7a27',stroke:'#4fa13a','stroke-width':1.5,transform:'translate('+x+' '+y+') rotate('+rot+')',filter:'url(#fuzz)'},stems);
+  }
+  stem('M370 992 C372 900 366 780 372 640 C374 590 370 560 330 520',16);   // to big flower
+  stem('M365 992 C340 930 310 880 300 830 C296 800 296 770 262 740',11);   // to lower-left
+  stem('M372 992 C388 920 404 840 420 780 C430 750 450 745 466 740',11);   // to lower-right
+  stem('M372 992 C400 930 440 880 480 800',10);
+  stem('M370 700 C380 650 395 600 405 560 C415 520 505 540 505 560',9);  // to right flower
+  leaf(300,880,95,34,-150);leaf(330,960,110,38,-30);leaf(375,900,100,34,-60);
+  leaf(280,640,90,34,-20);leaf(330,700,110,40,25);leaf(395,720,100,36,-55);leaf(350,860,120,40,200);
+
+  // ---- bud (back, green) ----
+  var bud=el('g',{filter:'url(#fuzz)'},root);
+  for(var i=0;i<34;i++){
+    var a=-Math.PI+r()*Math.PI*1.1, d=18+r()*60;
+    var x=410+Math.cos(a)*d*1.5, y=352+Math.sin(a)*d*.55+8;
+    el('path',{d:'M0 0 Q6 -22 0 -46 Q-6 -22 0 0Z',fill:r()>.5?'#2e6a21':'#3d8a2d',
+      transform:'translate('+(410+(r()-.5)*40)+' '+(372+(r()-.4)*10)+') rotate('+(-90+(x-410)*.9+(r()-.5)*40)+') scale('+(.6+r()*.7)+')'},bud);
+  }
+  el('ellipse',{cx:408,cy:322,rx:12,ry:6,fill:'#d6a817'},bud);
+
+  // ---- flower factory ----
+  function flower(cx,cy,R,tilt,sy,rot,disc,green,petals){
+    var g=el('g',{transform:'translate('+cx+' '+cy+') rotate('+rot+') scale(1 '+sy+') '},root);
+    var body=el('g',{filter:'url(#fuzz)'},g);
+    function ring(n,len,wd,fill,off,ss){
+      for(var i=0;i<n;i++){
+        var a=360/n*i+off+(r()-.5)*5, L=len*(0.9+r()*.2), W=wd*(0.85+r()*.3);
+        var p=el('g',{transform:'rotate('+a+') translate(0 '+(-disc*.8)+') scale('+ss+')'},body);
+        el('path',{d:'M0 0 C'+(W)+' '+(-L*.25)+' '+(W*.9)+' '+(-L*.8)+' 0 '+(-L)+' C'+(-W*.9)+' '+(-L*.8)+' '+(-W)+' '+(-L*.25)+' 0 0Z',fill:fill,stroke:'#fff1a0','stroke-opacity':.55,'stroke-width':1.2},p);
+        // vein lines
+        el('path',{d:'M0 -6 L0 '+(-L*.85)+' M'+(-W*.4)+' -8 L'+(-W*.3)+' '+(-L*.75)+' M'+(W*.4)+' -8 L'+(W*.3)+' '+(-L*.75),stroke:'#b5700a','stroke-opacity':.5,'stroke-width':1,fill:'none'},p);
+      }
+    }
+    var L=R-disc*.8;
+    ring(petals,L,L*.26,'url(#petal2)',6,.95);
+    ring(petals,L*.95,L*.25,'url(#petal)',0,1);
+    // centre
+    if(green){
+      el('circle',{r:disc,fill:'url(#gdisc)'},g);
+      for(var i=0;i<40;i++){var a=r()*6.283,d=r()*disc*.9;el('circle',{cx:Math.cos(a)*d,cy:Math.sin(a)*d,r:1.6+r()*2,fill:r()>.5?'#8fc64a':'#1c4a18'},g);}
+    }else{
+      el('circle',{r:disc,fill:'url(#disc)',filter:'url(#fuzz)'},g);
+      for(var i=0;i<170;i++){
+        var a=r()*6.283,d=Math.sqrt(r())*disc*.97;
+        el('circle',{cx:Math.cos(a)*d,cy:Math.sin(a)*d,r:.8+r()*1.8,
+          fill:d>disc*.62?(r()>.4?'#d8541c':'#e9a038'):'#3b1a0c',opacity:.9},g);
+      }
+      el('circle',{r:disc*.2,fill:'#8fb04a'},g);
+      el('circle',{r:disc*.12,fill:'#c6d96a'},g);
+    }
+    return g;
+  }
+
+  var sw=el('g',{'class':'sway'},root);
+  // move stems/bud into sway group
+  sw.appendChild(stems);sw.appendChild(bud);
+  var fl=[
+    [268,470,175,0,1.0,0,62,false,26],   // big top-left
+    [512,590,100,0,1.35,-14,40,false,22],// right (tilted)
+    [245,800,108,0,1.3,-8,42,false,22],  // lower-left
+    [480,790,84,0,1.15,12,38,true,20]    // lower-right (back view, green)
+  ];
+  var ids=['sway2','sway','sway2','sway'];
+  var t=0;
+  fl.forEach(function(f,i){
+    var holder=el('g',{'class':i%2?'sway':'sway2',style:'animation-delay:'+(-i*.7)+'s'},root);
+    var g=flower.apply(null,f);
+    holder.appendChild(g);
+  });
+
+  // streaks
+  var st=document.getElementById('streaks');
+  for(var i=0;i<26;i++){
+    var y=520+r()*340, x=190+r()*170, l=60+r()*150;
+    el('line',{x1:x,x2:x+l,y1:y,y2:y+(r()-.5)*2,'stroke-width':1+r()*1.5,opacity:.2+r()*.4},st);
+  }
+})();
+</script>
+</body>
+</html>
